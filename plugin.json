@@ -1,0 +1,50 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "makanbox",
+  "version": "1.0.0",
+  "description": "Makan Box, custom printed food boxes: list box styles, boards and finishes, get a dieline for your size, check artwork for print, and open the designer or a quote request",
+  "author": {
+    "name": "Makan Box",
+    "email": "social@makanbox.com",
+    "url": "https://www.makanbox.com"
+  },
+  "homepage": "https://www.makanbox.com/developers",
+  "repository": "https://github.com/Kelin-Studio/makanbox-mcp",
+  "license": "MIT",
+  "keywords": ["food packaging", "custom boxes", "dieline", "packaging", "prepress", "artwork check", "print", "cake box", "pizza box", "takeaway box", "mcp"],
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "Makan Box",
+        "shortDescription": "Custom printed food boxes",
+        "longDescription": "Makan Box makes custom printed food boxes. Ask for anything to do with food packaging:\n\n- See the box styles Makan Box makes and which suit a cake, pizza, pastry or takeaway meal.\n- See the boards, finishes and print methods.\n- Get a dieline (flat layout) as an SVG or PDF for a style and your inside size in millimetres.\n- Check a PNG, JPEG or SVG artwork file for print: resolution, colour mode and bleed.\n- Open the Makan Box designer with your size filled in, or a prefilled quote request.\n\nThere is no instant price in the chat. Makan Box replies to a quote request with a price. Nothing here places an order or takes a payment. Signed-in customers can also ask where an order is and get its proof and artwork links.\n\nA dieline from these tools is for quotes and mock-ups. A production die needs Makan Box's own tooling.",
+        "developerName": "Kelin Studio",
+        "category": "Productivity",
+        "capabilities": ["Box style guide", "Dielines", "Artwork check", "Order status"],
+        "websiteURL": "https://www.makanbox.com",
+        "supportURL": "https://www.makanbox.com/developers",
+        "privacyPolicyURL": "https://www.makanbox.com/privacy",
+        "termsOfServiceURL": "https://www.makanbox.com/terms",
+        "defaultPrompt": [
+          "What box styles does Makan Box have for a 12 inch pizza?",
+          "Give me the dieline for a straight tuck end box, 120 x 80 x 40 mm, as an SVG.",
+          "Check this logo file for print on a Makan Box carton."
+        ],
+        "brandColor": "#E8501F",
+        "brandColorDark": "#FF7A45",
+        "composerIcon": "./assets/icon.png",
+        "composerIconDark": "./assets/icon.png",
+        "logo": "./assets/logo.png",
+        "logoDark": "./assets/logo.png"
+      }
+    },
+    "com.makanbox": {
+      "mcp": {
+        "public": "https://www.makanbox.com/mcp",
+        "account": "https://www.makanbox.com/mcp/account",
+        "serverCard": "https://www.makanbox.com/.well-known/mcp/server-card.json"
+      },
+      "llms": "https://www.makanbox.com/llms.txt"
+    }
+  }
+}

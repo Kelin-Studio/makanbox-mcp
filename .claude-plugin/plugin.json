@@ -1,0 +1,14 @@
+{
+  "name": "makanbox",
+  "version": "1.0.0",
+  "description": "Makan Box, custom printed food boxes: list box styles, boards and finishes, get a dieline for your size, check artwork for print, and open the designer or a quote request",
+  "author": {
+    "name": "Makan Box",
+    "email": "social@makanbox.com",
+    "url": "https://www.makanbox.com"
+  },
+  "homepage": "https://www.makanbox.com/developers",
+  "repository": "https://github.com/Kelin-Studio/makanbox-mcp",
+  "license": "MIT",
+  "keywords": ["food packaging", "custom boxes", "dieline", "packaging", "prepress", "artwork check", "print"]
+}

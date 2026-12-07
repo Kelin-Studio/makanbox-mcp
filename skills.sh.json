@@ -1,0 +1,5 @@
+{
+  "name": "makanbox",
+  "description": "Makan Box food packaging skills: a packaging brief and free local dieline, artwork, sheet layout and volume tools.",
+  "skills": ["skills/makanbox-packaging-brief", "skills/makanbox-free-tools"]
+}

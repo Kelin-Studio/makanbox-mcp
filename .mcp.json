@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "makanbox": {
+      "type": "http",
+      "url": "https://www.makanbox.com/mcp"
+    }
+  }
+}

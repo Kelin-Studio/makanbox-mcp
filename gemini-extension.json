@@ -1,0 +1,11 @@
+{
+  "name": "makanbox",
+  "version": "1.0.0",
+  "description": "Makan Box, custom printed food boxes: list box styles, boards and finishes, get a dieline for your size, check artwork for print, and open the designer or a quote request",
+  "contextFileName": "GEMINI.md",
+  "mcpServers": {
+    "makanbox": {
+      "httpUrl": "https://www.makanbox.com/mcp"
+    }
+  }
+}

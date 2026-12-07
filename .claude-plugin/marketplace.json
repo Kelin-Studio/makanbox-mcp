@@ -1,0 +1,16 @@
+{
+  "name": "makanbox",
+  "description": "Makan Box, custom printed food boxes",
+  "owner": {
+    "name": "Makan Box",
+    "email": "social@makanbox.com",
+    "url": "https://www.makanbox.com"
+  },
+  "plugins": [
+    {
+      "name": "makanbox",
+      "source": "./",
+      "description": "Makan Box, custom printed food boxes: list box styles, boards and finishes, get a dieline for your size, check artwork for print, and open the designer or a quote request"
+    }
+  ]
+}
