@@ -139,7 +139,8 @@ Made by [Kelin Studio](https://www.kelin.studio). MIT licence.
   <a href="https://github.com/Kelin-Studio/kelin-mcp">Kelin Studio</a> &nbsp;&middot;&nbsp;
   <b>Makan Box</b> &nbsp;&middot;&nbsp;
   <a href="https://github.com/Kelin-Studio/nus-mcp">NUS Maps</a> &nbsp;&middot;&nbsp;
-  <a href="https://github.com/Kelin-Studio/redtik-mcp">RedTik</a>
+  <a href="https://github.com/Kelin-Studio/redtik-mcp">RedTik</a> &nbsp;&middot;&nbsp;
+  <a href="https://github.com/Kelin-Studio/viza-mcp">VIZA</a>
 </p>
 
 <p align="center">
