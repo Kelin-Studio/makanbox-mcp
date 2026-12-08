@@ -133,6 +133,7 @@ Made by [Kelin Studio](https://www.kelin.studio). MIT licence.
 </p>
 
 <p align="center">
+  <a href="https://github.com/groovesheet/groovesheet-mcp">GrooveSheet</a> &nbsp;&middot;&nbsp;
   <a href="https://github.com/Kelin-Studio/hsauto-mcp">HS Auto</a> &nbsp;&middot;&nbsp;
   <a href="https://github.com/Kelin-Studio/volumet-mcp">Volumet</a> &nbsp;&middot;&nbsp;
   <a href="https://github.com/Kelin-Studio/chatfairy-mcp">ChatFairy</a> &nbsp;&middot;&nbsp;
@@ -140,6 +141,9 @@ Made by [Kelin Studio](https://www.kelin.studio). MIT licence.
   <b>Makan Box</b> &nbsp;&middot;&nbsp;
   <a href="https://github.com/Kelin-Studio/nus-mcp">NUS Maps</a> &nbsp;&middot;&nbsp;
   <a href="https://github.com/Kelin-Studio/redtik-mcp">RedTik</a> &nbsp;&middot;&nbsp;
+  <a href="https://github.com/Kelin-Studio/onehub-mcp">Onehub</a> &nbsp;&middot;&nbsp;
+  <a href="https://github.com/Kelin-Studio/eacpainting-mcp">EAC Painting</a> &nbsp;&middot;&nbsp;
+  <a href="https://github.com/Kelin-Studio/yuhome-mcp">YU HOME</a> &nbsp;&middot;&nbsp;
   <a href="https://github.com/Kelin-Studio/viza-mcp">VIZA</a>
 </p>
 
